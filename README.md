@@ -3,7 +3,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srushti-pillare-065032294/)
 [![Medium](https://img.shields.io/badge/Medium-Articles-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@srushtipillare)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:srushtipillare@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Srushti-17)
 
 ## Professional Summary
 
@@ -41,14 +40,6 @@ Software Developer with a background in Artificial Intelligence and an interest 
 **Tools & Platforms:** Git, GitHub, Postman, Swagger UI, GitHub Copilot, Microsoft Azure, GitHub Actions, CI/CD
 
 **Practices:** API Testing, Code Review, Debugging, Responsive UI Development
-
-## Education
-
-**J D College of Engineering & Management, Nagpur**
-
-Bachelor of Technology in Artificial Intelligence
-
-*2022 – 2026 | CGPA: 8.93*
 
 ## Certifications & Achievements
 
