@@ -12,7 +12,7 @@ Software Developer with a background in Artificial Intelligence and an interest 
 
 **Junior MERN Stack Developer | AurinHubb Technologies FZCO**
 
-*September 2026 – Present*
+*September 2026 – Present | Remote*
 
 - Contributing to full-stack application development using the MERN stack.
 - Working on application features, backend APIs, and frontend integration.
