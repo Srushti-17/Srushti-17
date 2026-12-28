@@ -50,8 +50,8 @@ Software Developer with a background in Artificial Intelligence and an interest 
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Srushti-17&show_icons=true&theme=default&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=Srushti-17&show_icons=true&theme=default&hide_border=true&include_all_commits=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Srushti-17&theme=github-light-blue&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Srushti-17&layout=compact&theme=default&hide_border=true)
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Srushti-17&layout=compact&theme=default&hide_border=true)
