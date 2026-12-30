@@ -41,13 +41,6 @@ Software Developer with a background in Artificial Intelligence and an interest 
 
 **Practices:** API Testing, Code Review, Debugging, Responsive UI Development
 
-## Certifications & Achievements
-
-- Finalist – HackOrbit 2025 National Hackathon; developed EcoSwap, an AI-based solution.
-- Virtual Internship Program in Web Development – Coderscave.
-- The Complete Python Bootcamp – Udemy.
-- Kaggle – Intro to Machine Learning, Intermediate Machine Learning, Feature Engineering.
-
 ## GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.shion.dev/api?username=Srushti-17&show_icons=true&theme=default&hide_border=true&include_all_commits=true)
